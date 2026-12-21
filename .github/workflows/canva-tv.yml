@@ -1,0 +1,59 @@
+# Canva → TV: kiểm tra Canva mỗi 15 phút (khoảng 7h–23h giờ Đức). Trang 1–3 có sửa → xuất lại → thay video tivi.
+# Cấu hình trang nào lên tivi nào: tv/canva.json. Hướng dẫn: tv/CANVA-HUONG-DAN.md
+name: Canva → TV
+
+on:
+  schedule:
+    - cron: "*/15 5-21 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Xuất lại tất cả trang, kể cả khi Canva không đổi"
+        type: boolean
+        default: false
+  push:
+    branches: [master]
+    paths:
+      - "tv/canva-export.json"
+      - "tv/canva.json"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: canva-tv
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Đồng bộ từ Canva
+        id: sync
+        env:
+          CANVA_CLIENT_ID: ${{ secrets.CANVA_CLIENT_ID }}
+          CANVA_CLIENT_SECRET: ${{ secrets.CANVA_CLIENT_SECRET }}
+          CANVA_REFRESH_TOKEN: ${{ secrets.CANVA_REFRESH_TOKEN }}
+          CANVA_ACCESS_TOKEN: ${{ secrets.CANVA_ACCESS_TOKEN }}
+          CANVA_ACCESS_EXPIRES: ${{ secrets.CANVA_ACCESS_EXPIRES }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_PAT }}
+          FORCE: ${{ inputs.force }}
+        run: python3 tv/tools/canva_sync.py sync
+
+      - name: Lưu lên GitHub (web tivi)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Canva TV"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tv
+          if git diff --cached --quiet; then echo "Không có gì mới để lưu."; exit 0; fi
+          git commit -m "TV: cập nhật từ Canva"
+          git pull --rebase -q origin master
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true

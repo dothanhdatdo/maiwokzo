@@ -1,0 +1,32 @@
+# Chạy MỘT LẦN để kết nối Canva: dán "mã kết nối" lấy từ trang tv/canva-ket-noi.html.
+name: Canva – kết nối lần đầu
+
+on:
+  workflow_dispatch:
+    inputs:
+      ma:
+        description: "Mã kết nối (dán từ trang canva-ket-noi.html)"
+        required: true
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Đổi mã lấy token Canva
+        env:
+          MA: ${{ inputs.ma }}
+          CANVA_CLIENT_ID: ${{ secrets.CANVA_CLIENT_ID }}
+          CANVA_CLIENT_SECRET: ${{ secrets.CANVA_CLIENT_SECRET }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_PAT }}
+        run: python3 tv/tools/canva_sync.py connect
+
+      - name: Kiểm tra Canva ngay
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run canva-tv.yml --ref master --repo "${{ github.repository }}"

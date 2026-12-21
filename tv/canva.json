@@ -1,0 +1,39 @@
+{
+  "_ghi_chu": "Trang Canva nào lên tivi nào. GitHub Actions kiểm tra Canva mỗi 15 phút (7h–23h); trang nào sửa thì xuất lại và thay file. Đuôi .mp4 = xuất video (giữ phần video trong trang), .png = xuất ảnh.",
+  "redirect_uri": "https://dothanhdatdo.github.io/maiwokzo/tv/canva-ket-noi.html",
+  "designs": [
+    {
+      "design_id": "DAHMRsyznfk",
+      "ten": "zo- übersicht (A4 (Querformat))",
+      "pages": [
+        {
+          "page": 1,
+          "file": "tv/media/tv1.mp4",
+          "tivi": "TV 1"
+        },
+        {
+          "page": 2,
+          "file": "tv/media/tv2.mp4",
+          "tivi": "TV 2"
+        },
+        {
+          "page": 3,
+          "file": "tv/media/tv3.mp4",
+          "tivi": "TV 3"
+        }
+      ]
+    },
+    {
+      "design_id": "DAHXFIp-cyg",
+      "ten": "box to go tv (tivi treo dọc, nội dung đã xoay sẵn trong Canva)",
+      "pages": [
+        {
+          "page": 1,
+          "file": "tv/media/tv4.jpg",
+          "width": 2560,
+          "tivi": "TV 4"
+        }
+      ]
+    }
+  ]
+}

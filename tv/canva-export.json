@@ -1,0 +1,33 @@
+{
+  "_ghi_chu": "Link xuất từ Canva (hết hạn sau vài giờ). GitHub Actions tải về rồi tự xoá file này.",
+  "files": [
+    {
+      "page": 1,
+      "file": "tv/media/tv1.mp4",
+      "url": "https://export-download.canva.com/yznfk/DAHMRsyznfk/-1/0-6882026238379734869.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T220324Z&X-Amz-Expires=7311&X-Amz-Signature=4fc81bb17fdd721d9a127f484adcf62b946527cfb0caa58d54ee210dbe285ac2&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2000%3A05%3A15%20GMT",
+      "design_id": "DAHMRsyznfk",
+      "updated_at": 1795365222
+    },
+    {
+      "page": 2,
+      "file": "tv/media/tv2.mp4",
+      "url": "https://export-download.canva.com/yznfk/DAHMRsyznfk/-1/0-5326032566523460190.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T022701Z&X-Amz-Expires=79704&X-Amz-Signature=ac71adfc8cad4e7a95bfeaa62ca72467c0be8f9f5b644e61e3da4a99de43dbdf&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2000%3A35%3A25%20GMT",
+      "design_id": "DAHMRsyznfk",
+      "updated_at": 1795365222
+    },
+    {
+      "page": 3,
+      "file": "tv/media/tv3.mp4",
+      "url": "https://export-download.canva.com/yznfk/DAHMRsyznfk/-1/0-5313647668152715121.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T213507Z&X-Amz-Expires=9066&X-Amz-Signature=a44f66a83a8272e36873d8d6dc4b1935bacaacdf11cc5154ee998d827d651e6e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2000%3A06%3A13%20GMT",
+      "design_id": "DAHMRsyznfk",
+      "updated_at": 1795365222
+    },
+    {
+      "page": 1,
+      "file": "tv/media/tv4.jpg",
+      "design_id": "DAHXFIp-cyg",
+      "updated_at": 1797893451,
+      "url": "https://export-download.canva.com/p-cyg/DAHXFIp-cyg/-1/0/0001-4355506847370987135.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T133452Z&X-Amz-Expires=39523&X-Amz-Signature=7e037f82729cee39712945d00bebbf0a704f4aa6f18520f441f75da25866db6d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2000%3A33%3A35%20GMT"
+    }
+  ]
+}

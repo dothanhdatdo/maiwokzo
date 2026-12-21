@@ -11,6 +11,7 @@
 // Một mục duy nhất thì hiển thị/lặp mãi.
 //
 // TV_VERSION: đổi giá trị này mỗi khi thay ảnh/video trong media/ để tivi tải bản mới
+// (bộ đồng bộ Canva tv/tools/canva_sync.py tự đổi dòng này khi có trang mới)
 // (nếu không đổi, tivi giữ bản đã lưu và không tải lại 11–19 MB mỗi 10 phút).
 window.TV_VERSION = "2026-10-31";
 
@@ -36,14 +37,13 @@ var BOX_TV4 = [{ days: T2_T6, from: "10:50", to: "16:45" }, TEST, TEST_HOM_NAY];
 var CA_NGAY = [{ days: T2_T6.concat(T7), from: "11:00", to: "21:30" }, TEST, TEST_HOM_NAY];
 
 window.TV_PLAYLISTS = {
-  1: [
-    { type: "video", src: "media/tv1.mp4", when: TRUA },
-    { type: "video", src: "media/tv1-toi-1.mp4", when: TOI },
-    { type: "video", src: "media/tv1-toi-2.mp4", when: TOI }
-  ],
+  // Tivi 1–3 = trang 1–3 của Canva "zo- übersicht", tự cập nhật từ Canva (xem tv/canva.json).
+  // Tivi 1 chiếu trang 1 suốt giờ mở cửa (trước đây buổi tối chuyển sang trang 5–6).
+  1: [{ type: "video", src: "media/tv1.mp4", when: CA_NGAY }],
   2: [{ type: "video", src: "media/tv2.mp4", when: CA_NGAY }],
   3: [{ type: "video", src: "media/tv3.mp4", when: TRUA_TV35 }],
-  4: [{ type: "image", src: "media/tv4.png", when: BOX_TV4 }],
+  // Tivi 4 = Canva "box to go tv", tự cập nhật từ Canva (xem tv/canva.json).
+  4: [{ type: "image", src: "media/tv4.jpg", when: BOX_TV4 }],
   // Tivi 5: SUSHI-PAUSE – tạm chiếu bảng thông báo thay cho menu Sushi.
   // Khi bán Sushi lại: đổi src về "media/tv5.png" và đổi TV_VERSION.
   5: [{ type: "image", src: "media/tv5-sushi-pause.jpg", when: TRUA_TV35 }]
