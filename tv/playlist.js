@@ -13,7 +13,7 @@
 // TV_VERSION: đổi giá trị này mỗi khi thay ảnh/video trong media/ để tivi tải bản mới
 // (bộ đồng bộ Canva tv/tools/canva_sync.py tự đổi dòng này khi có trang mới)
 // (nếu không đổi, tivi giữ bản đã lưu và không tải lại 11–19 MB mỗi 10 phút).
-window.TV_VERSION = "2026-10-31";
+window.TV_VERSION = "canva-20261221-225452";
 
 var T2_T6 = [1, 2, 3, 4, 5];
 var T7 = [6];
