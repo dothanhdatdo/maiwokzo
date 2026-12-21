@@ -344,8 +344,10 @@ def cmd_sync():
     force = os.environ.get("FORCE", "").lower() == "true"
     config = read_json(CONFIG, {"designs": []})
     state = read_json(STATE, {})
+    before = json.dumps(state, sort_keys=True)
     previous_error = state.get("loi")
     changed = False
+    failed = False
     try:
         changed = run_one_shot(state) or changed
         at = access_token()
@@ -355,16 +357,17 @@ def cmd_sync():
             for item in config.get("designs", []):
                 changed = sync_design(at, item, state, force) or changed
         state.pop("loi", None)
-        failed = False
-    except Exception as e:  # ghi lỗi lại, chỉ báo lỗi (gửi email) ở lần đầu gặp lỗi đó
+    except Exception as e:  # ghi lỗi lại; chỉ báo lỗi (GitHub gửi email) ở lần đầu gặp lỗi đó
         log(f"LỖI: {e}")
         state["loi"] = {"luc": now_text(), "noi_dung": str(e)[:500]}
         failed = not previous_error or previous_error.get("noi_dung") != state["loi"]["noi_dung"]
+        if not failed:
+            state["loi"] = previous_error  # cùng lỗi cũ: giữ nguyên, không ghi file mới
     if changed:
         bump_version()
         state["lan_cap_nhat_tivi"] = now_text()
-    state["lan_kiem_tra"] = now_text() if (changed or failed or not previous_error) else state.get("lan_kiem_tra")
-    if changed or failed or state.get("loi") != previous_error:
+    # Chỉ ghi file khi trạng thái thật sự đổi (để không tạo commit mỗi 15 phút)
+    if json.dumps(state, sort_keys=True) != before:
         write_json(STATE, state)
     return 1 if failed else 0
 
