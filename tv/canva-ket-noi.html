@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kết nối Canva – Mai Wok TV</title>
+<!-- Trang dùng MỘT LẦN để cho phép GitHub tự lấy trang Canva lên tivi.
+     Trang tạo mã PKCE, mở Canva để anh bấm Cho phép, rồi hiện "mã kết nối" để dán vào GitHub Actions
+     (workflow "Canva – kết nối lần đầu"). Trang không gửi mã đi đâu cả. -->
+<style>
+  :root { --red: #c8102e; --ink: #1d1d1f; --muted: #5f6368; --line: #e3e3e3; --bg: #faf8f5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 24px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; }
+  input, textarea { width: 100%; font: 16px/1.4 ui-monospace, Menlo, Consolas, monospace; padding: 12px; border: 1px solid #c9c9c9; border-radius: 10px; background: #fff; color: var(--ink); }
+  textarea { height: 120px; resize: vertical; word-break: break-all; }
+  button, a.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; margin-top: 12px;
+    border: 0; border-radius: 10px; background: var(--red); color: #fff; font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer; }
+  button[disabled] { opacity: .45; cursor: default; }
+  a.btn.alt, button.alt { background: var(--ink); }
+  :focus-visible { outline: 3px solid #1a73e8; outline-offset: 2px; }
+  ol { padding-left: 22px; margin: 8px 0 0; }
+  li { margin: 4px 0; }
+  .ok { color: #137333; font-weight: 600; }
+  .err { color: var(--red); font-weight: 600; }
+  .hidden { display: none; }
+  small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kết nối Canva với tivi</h1>
+  <p class="sub">Làm một lần. Sau đó trang Canva sửa xong sẽ tự lên tivi.</p>
+
+  <section id="start" class="card">
+    <label for="cid">Client ID của Canva</label>
+    <input id="cid" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="OC-…">
+    <small>Lấy ở Canva Developers → integration "Mai Wok TV" → Client ID.</small><br>
+    <button id="go" type="button" disabled>Kết nối Canva</button>
+  </section>
+
+  <section id="done" class="card hidden">
+    <p class="ok">Canva đã cho phép. Còn 1 bước nữa, làm ngay trong vài phút:</p>
+    <label for="ma">Mã kết nối</label>
+    <textarea id="ma" readonly></textarea>
+    <button id="copy" type="button" class="alt">Sao chép mã</button>
+    <ol>
+      <li>Bấm <b>Mở GitHub</b> bên dưới.</li>
+      <li>Bấm <b>Run workflow</b>, dán mã vào ô, rồi bấm <b>Run workflow</b> màu xanh.</li>
+      <li>Chờ khoảng 1 phút: dấu tích xanh là xong.</li>
+    </ol>
+    <a id="gh" class="btn" href="https://github.com/dothanhdatdo/maiwokzo/actions/workflows/canva-ket-noi.yml">Mở GitHub</a>
+  </section>
+
+  <section id="error" class="card hidden">
+    <p class="err" id="errtext"></p>
+    <button id="retry" type="button">Thử lại</button>
+  </section>
+</main>
+<script>
+{
+  const KEY = "mw_canva_connect";
+  const SCOPES = "design:meta:read design:content:read";
+  const redirectUri = location.origin + location.pathname;
+  const $ = (id) => document.getElementById(id);
+  const show = (id) => { for (const s of ["start", "done", "error"]) $(s).classList.toggle("hidden", s !== id); };
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } };
+  const save = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
+
+  const b64url = (bytes) => btoa(String.fromCharCode(...new Uint8Array(bytes)))
+    .replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const random = (n) => b64url(crypto.getRandomValues(new Uint8Array(n)));
+
+  async function connect() {
+    const clientId = $("cid").value.trim();
+    if (!clientId) return;
+    const verifier = random(64);                       // 86 ký tự, đúng chuẩn PKCE (43–128)
+    const challenge = b64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
+    const state = random(24);
+    save({ clientId, verifier, state });
+    const q = new URLSearchParams({
+      code_challenge: challenge,
+      code_challenge_method: "s256",
+      scope: SCOPES,
+      response_type: "code",
+      client_id: clientId,
+      state,
+      redirect_uri: redirectUri
+    });
+    location.href = "https://www.canva.com/api/oauth/authorize?" + q.toString().replace(/\+/g, "%20");
+  }
+
+  function fail(text) { $("errtext").textContent = text; show("error"); }
+
+  const params = new URLSearchParams(location.search);
+  const saved = load();
+  $("cid").value = saved.clientId || "";
+  $("go").disabled = !$("cid").value.trim();
+  $("cid").addEventListener("input", () => { $("go").disabled = !$("cid").value.trim(); });
+  $("go").addEventListener("click", () => connect().catch((e) => fail("Không mở được Canva: " + e.message)));
+  $("retry").addEventListener("click", () => { history.replaceState(null, "", redirectUri); show("start"); });
+  $("copy").addEventListener("click", async () => {
+    $("ma").select();
+    try { await navigator.clipboard.writeText($("ma").value); $("copy").textContent = "Đã sao chép ✓"; }
+    catch (e) { document.execCommand && document.execCommand("copy"); $("copy").textContent = "Đã chọn mã – bấm giữ để sao chép"; }
+  });
+
+  if (params.get("error")) {
+    fail("Canva báo: " + (params.get("error_description") || params.get("error")));
+  } else if (params.get("code")) {
+    if (!saved.verifier || params.get("state") !== saved.state) {
+      fail("Mã không khớp với lần bấm Kết nối (có thể do mở trên máy/trình duyệt khác). Bấm Thử lại.");
+    } else {
+      $("ma").value = params.get("code") + "|" + saved.verifier;
+      show("done");
+    }
+    history.replaceState(null, "", redirectUri); // xoá mã khỏi thanh địa chỉ
+  } else {
+    show("start");
+  }
+}
+</script>
+</body>
+</html>
