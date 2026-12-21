@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mai Wok TV – Übersicht TV 3</title>
+<!-- Trang 1 ảnh, chiếu toàn màn hình, không hẹn giờ. Mở thẳng trên trình duyệt của tivi Samsung.
+     Muốn đổi ảnh: thay file media/uebersicht-tv3.png (giữ nguyên tên) – tivi tự nhận trong vòng 10 phút. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
+  #bild { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; }
+</style>
+</head>
+<body>
+<img id="bild" src="media/uebersicht-tv3.png" alt="">
+<script>
+(function () {
+  // Viết kiểu JavaScript cũ để chạy được trên tivi Samsung đời cũ.
+  var img = document.getElementById("bild");
+  var file = "media/uebersicht-tv3.png";
+
+  // Mỗi 10 phút tải ảnh mới ngầm phía sau; tải xong mới đổi. Mất mạng thì giữ ảnh đang hiện.
+  setInterval(function () {
+    var url = file + "?t=" + new Date().getTime();
+    var next = new Image();
+    next.onload = function () { img.src = url; };
+    next.src = url;
+  }, 10 * 60 * 1000);
+
+  // Bấm OK trên điều khiển để thử chế độ toàn màn hình (nếu trình duyệt cho phép)
+  function fullscreen() {
+    var d = document.documentElement;
+    var f = d.requestFullscreen || d.webkitRequestFullscreen || d.webkitRequestFullScreen;
+    if (f) { try { var r = f.call(d); if (r && r.catch) r.catch(function () {}); } catch (e) {} }
+  }
+  document.addEventListener("click", fullscreen);
+  document.addEventListener("keydown", function (e) { if (e.keyCode === 13) fullscreen(); });
+})();
+</script>
+</body>
+</html>
