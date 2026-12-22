@@ -47,7 +47,8 @@ AUTHOR="$(find "$HOME" -name 'mwtv.p12' -path '*author*' | head -1)"
 echo "Chứng chỉ tác giả: $AUTHOR"
 
 "$TIZEN" security-profiles add -n mwtv -a "$AUTHOR" -p "$PW" || true
-PROFILES="$(find "$HOME" -name profiles.xml | head -1)"
+PROFILES="$HOME/tizen-studio-data/profile/profiles.xml"
+[ -f "$PROFILES" ] || PROFILES="$(find "$HOME/tizen-studio-data" -name profiles.xml | head -1)"
 echo "profiles.xml: $PROFILES"
 if [ -n "$PROFILES" ]; then
   "$TIZEN" cli-config "default.profiles.path=$PROFILES" || true
