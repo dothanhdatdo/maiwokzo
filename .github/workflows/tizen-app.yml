@@ -1,0 +1,52 @@
+# Đóng gói + ký app Mai Wok TV cho màn hình Samsung (thay app Yodeck). Kết quả: tv/app/1 … tv/app/4
+# Cài trên màn hình: Home → App Management → Install Custom App → https://dothanhdatdo.github.io/maiwokzo/tv/app/1
+name: TV app (Samsung)
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "tv/tizen-app/**"
+      - ".github/workflows/tizen-app.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: tizen-app
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "11"
+
+      - name: Đóng gói và ký app
+        run: |
+          set -o pipefail
+          bash tv/tizen-app/build.sh 2>&1 | tee "$RUNNER_TEMP/build-log.txt"
+
+      - name: Lưu lên GitHub
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p tv/app
+          { echo "Lần đóng gói: $(date -u '+%Y-%m-%d %H:%M UTC') – kết quả: ${{ job.status }}"; echo; tail -c 60000 "$RUNNER_TEMP/build-log.txt" 2>/dev/null; } > tv/app/build-log.txt
+          git config user.name "TV app build"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tv/app
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "TV app: đóng gói cho màn hình Samsung"
+          git pull --rebase -q origin master
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
