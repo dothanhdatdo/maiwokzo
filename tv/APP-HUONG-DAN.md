@@ -19,10 +19,13 @@ App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là
 
 ## Khi app chạy
 
-- Màn hình hiện chữ **"TV x – chưa có mạng, đang thử lại…"**: màn hình chưa vào được mạng. App tự thử lại 30 giây một lần, có mạng là tự mở trang.
-- Mạng chập chờn rồi có lại: app tự mở lại trang.
-- 5 giờ sáng mỗi ngày app tự mở lại trang một lần cho sạch bộ nhớ.
+- **App lưu sẵn video/ảnh ngay trên màn hình.** Mất mạng thì vẫn chiếu bản đã lưu, kể cả khi tắt rồi bật lại màn hình.
+- Có mạng: cứ 10 phút app kiểm tra nội dung mới một lần. Có nội dung mới thì app tải hết về trước rồi mới đổi, nên màn hình không bị đen giữa chừng.
+- **Chấm đỏ nhỏ ở góc dưới bên phải** nghĩa là màn hình đang mất mạng và chiếu bản đã lưu. Khi có mạng lại, chấm tự mất. Lúc mất mạng, app thử lại mỗi phút.
+- Lần cài đầu tiên cần có mạng để tải nội dung về. Video của TV 2 nặng khoảng 19 MB, nên lần đầu có thể mất vài chục giây.
+- 5 giờ sáng mỗi ngày app tự khởi động lại cho sạch bộ nhớ. Việc này không cần mạng.
 - Ngoài giờ chiếu của tivi thì màn hình đen, giống như trước.
+- **Màn hình đã cài bản 1.0.0:** gỡ app ở App Management rồi cài lại đúng địa chỉ cũ để lên bản 1.1.0 (bản có lưu sẵn).
 
 ## Nếu màn hình báo lỗi khi cài
 
@@ -32,6 +35,6 @@ App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là
 
 ## Kỹ thuật (cho người sửa sau này)
 
-- Mã nguồn app: `tv/tizen-app/src/`. App là một khung toàn màn hình mở `https://dothanhdatdo.github.io/maiwokzo/tv/?tv=<số>`.
+- Mã nguồn app: `tv/tizen-app/src/` (`player.js`). App đọc `tv/playlist.js` (cùng file với trang web tivi), tải ảnh/video vào bộ nhớ của màn hình (IndexedDB), rồi chiếu từ bản đã lưu.
 - GitHub Actions `.github/workflows/tizen-app.yml` chạy `tv/tizen-app/build.sh`: cài Tizen Studio CLI, tạo chứng chỉ, ký và đóng gói 4 bản vào `tv/app/<số>/` (`MaiWokTV.wgt` và `sssp_config.xml`). Nhật ký lần đóng gói gần nhất nằm ở `tv/app/build-log.txt`.
 - Sửa app: sửa file trong `src/`, tăng `version` trong `config.xml` (dạng 1.0.1). GitHub tự đóng gói lại. Vì chứng chỉ được tạo mới mỗi lần đóng gói, màn hình đã cài bản cũ có thể không tự lên bản mới được. Khi đó gỡ app ở App Management rồi cài lại địa chỉ cũ.

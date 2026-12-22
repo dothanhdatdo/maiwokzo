@@ -3,7 +3,7 @@
      Số tivi nằm trong tv.js (bước đóng gói tự ghi cho từng tivi). Nhớ tăng "version" (và <ver> trong sssp_config.xml)
      mỗi khi sửa app, để màn hình biết có bản mới. -->
 <widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets"
-        id="https://dothanhdatdo.github.io/maiwokzo/tv/app" version="1.0.0" viewmodes="maximized">
+        id="https://dothanhdatdo.github.io/maiwokzo/tv/app" version="1.1.0" viewmodes="maximized">
     <tizen:application id="MWZoTVapp1.MaiWokTV" package="MWZoTVapp1" required_version="2.3"/>
     <content src="index.html"/>
     <feature name="http://tizen.org/feature/screen.size.all"/>
