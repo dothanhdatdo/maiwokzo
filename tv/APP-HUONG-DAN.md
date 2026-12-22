@@ -28,7 +28,7 @@ App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là
 
 - **"Unable to download the app"**: kiểm tra lại địa chỉ (đúng chữ, không có dấu / ở cuối), và kiểm tra **ngày giờ** của màn hình. Ngày giờ sai thì không cài được.
 - **"Unable to install"** hoặc lỗi chứng chỉ (certificate): app hiện được ký bằng chứng chỉ loại "Tizen". Loại này thường được màn hình đời Tizen 4.0 đến 6.5 chấp nhận (khoảng 2019–2022). Màn hình đời 2023 trở đi (Tizen 7 trở lên) cần chứng chỉ cấp riêng từ Samsung. Khi đó gửi Claude **mã model** của màn hình (tem sau TV, hoặc Settings → Support → About) để làm tiếp.
-- Chứng chỉ "Tizen" của bộ công cụ Samsung hiện có hạn ghi đến **1/1/2027**. Nên cài app trước ngày đó. App đã cài vẫn chạy bình thường sau ngày này; chỉ việc cài mới sau ngày này mới có thể bị từ chối. Khi đó nhắn Claude đóng gói lại.
+- Chứng chỉ "Tizen" của bộ công cụ Samsung hiện có hạn ghi đến **1/1/2027**. Nên cài app trước ngày đó. App đã cài thường vẫn chạy tiếp sau ngày này; điều có thể bị ảnh hưởng là việc cài mới. Khi đó nhắn Claude đóng gói lại.
 
 ## Kỹ thuật (cho người sửa sau này)
 
