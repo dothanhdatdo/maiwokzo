@@ -1,6 +1,6 @@
 # App Mai Wok TV cho màn hình Samsung (thay app Yodeck)
 
-App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là vào thẳng trang tivi trên GitHub, toàn màn hình. Nội dung vẫn tự cập nhật từ Canva như trước.
+App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là chiếu thẳng nội dung của tivi đó, toàn màn hình, và vẫn chiếu được khi mất mạng. Nội dung vẫn tự cập nhật từ Canva như trước.
 
 | Tivi | Địa chỉ cài app (gõ đúng, **không** có dấu / ở cuối) |
 |---|---|
