@@ -1,90 +1,90 @@
-Lần đóng gói: 2026-12-22 16:20 UTC – kết quả: success
+Lần đóng gói: 2026-12-22 17:15 UTC – kết quả: success
 
-late-clip-image/data.json 
+p-image/data.json 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/images/thumbnail_001.jpg 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/title.png 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/client/images/thumbnail_001.jpg 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/manifest.json 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/data.json 
-[79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
 [79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image2.jpg 
-[79%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
 [80%] => platforms/tizen-6.5/mobile/widlprocxmls/tizen.widlprocxml 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_001.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image.png 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/manifest.json 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/data.json 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_002.jpg 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_010.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_001.jpg 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_005.jpg 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_003.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_010.jpg 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/title.png 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image.png 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_003.jpg 
 [80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_001.jpg 
-[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_008.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_002.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
+[80%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_002.jpg 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_008.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/manifest.json 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/data.json 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_006.jpg 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_007.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/manifest.json 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/data.json 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_006.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_009.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_005.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_007.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/title.png 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_003.jpg 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/title.png 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_005.jpg 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_001.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_004.jpg 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/manifest.json 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/js/main.js 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/index.html 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_002.jpg 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/webclip-snapshot.png 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/ic_l_webclip.png 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/ic_s_webclip.png 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project.config 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/webclip-snapshot.png 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/ic_m_webclip_n.png 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/description.xml 
 [81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/ic_m_webclip_s.png 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/description.xml 
 [81%] => platforms/tizen-7.0/wearable/widlprocxmls/w3cwidget.widlprocxml 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_002.jpg 
 [81%] => platforms/tizen-7.0/wearable/widlprocxmls/html5.widlprocxml 
 [81%] => platforms/tizen-7.0/wearable/codeassist/webwidget/cssCodeAssist.xml 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
 [81%] => platforms/tizen-7.0/wearable/codeassist/webwidget/ecmascript.js 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
 [81%] => platforms/tizen-7.0/wearable/codeassist/webwidget/tizen.js 
 [81%] => platforms/tizen-7.0/wearable/codeassist/webwidget/htmlCodeAssist.xml 
 [81%] => platforms/tizen-7.0/wearable/features/feature-wrt.properties 
-[81%] => platforms/tizen-7.0/wearable/privileges/privilege-wrt.properties 
 [81%] => platforms/tizen-7.0/wearable/schemas/access.xsd 
 [81%] => platforms/tizen-7.0/wearable/schemas/xml.xsd 
+[81%] => platforms/tizen-7.0/wearable/privileges/privilege-wrt.properties 
 [81%] => platforms/tizen-7.0/wearable/schemas/common.xsd 
 [81%] => platforms/tizen-7.0/wearable/schemas/serviceProfile.xsd 
-[81%] => platforms/tizen-7.0/wearable/schemas/widgets.tizen.xsd 
 [81%] => platforms/tizen-7.0/wearable/schemas/packaging-configuration.xsd 
+[81%] => platforms/tizen-7.0/wearable/schemas/widgets.tizen.xsd 
+[81%] => platforms/tizen-7.0/wearable/schemas/signature_schema.xsd 
 [81%] => platforms/tizen-7.0/wearable/schemas/widgets.xsd 
 [81%] => platforms/tizen-7.0/wearable/schemas/updates.xsd 
-[81%] => platforms/tizen-7.0/wearable/schemas/local.xsd 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/tizen-app-template.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/ic_m_web_basic_s.png 
+[81%] => platforms/tizen-7.0/wearable/schemas/local.xsd 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/ic_l_web_basic.png 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/icon.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/ic_m_web_basic_s.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/css/style.css 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/config.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/js/main.js 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/index.html 
-[81%] => platforms/tizen-7.0/wearable/schemas/signature_schema.xsd 
+[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/description.xml 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/project/icon.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/ic_s_web_basic.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/ic_m_web_basic_n.png 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/screenshot.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/LICENSE 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_n.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/screenshot.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/tizen-app-template.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/screenshot_circle.png 
-[81%] => platforms/tizen-6.5/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_s.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/icon.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/lib/web-helper-client.js 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_shift.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_space.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/images/tizen_32.png 
@@ -95,35 +95,35 @@ late-clip-image/data.json
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/config.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/js/user-script.js 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/index.html 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_s.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_n.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/screenshot_circle.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/basic/screenshot_circle.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_s_web_input_method_editor.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/ic_l_web_input_method_editor.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/description.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/snapshot_circle.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/tizen-app-template.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/screenshot_circle.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/images/tizen_32.png 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/icon.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/css/style.css 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/config.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/js/main.js 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/service/service.js 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/icon.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/index.html 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/project/css/style.css 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/snapshot_circle.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_s_web_ui_service.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/description.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_m_web_ui_service_n.png 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/IMEApplication/project/lib/web-helper-client.js 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_l_web_ui_service.png 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_s_web_addon.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/tizen-app-template.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_s_web_ui_service.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_s_web_addon.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/WebService/ic_l_web_ui_service.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/project/config.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/project/shared/res/manifest.json 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_m_web_addon_s.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/description.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_l_web_addon.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_m_web_addon_n.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/ic_l_web_addon.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/tizen-app-template.xml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/css/style.css 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/project/icon.png 
@@ -135,26 +135,26 @@ late-clip-image/data.json
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/ic_m_widget_n.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/ic_s_widget.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/description.xml 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/preview.png 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/preview.png 
-[81%] => platforms/tizen-7.0/mobile/widlprocxmls/w3cwidget.widlprocxml 
 [81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/ic_m_widget_s.png 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/screenshot_circle.png 
+[81%] => platforms/tizen-7.0/mobile/widlprocxmls/w3cwidget.widlprocxml 
 [81%] => platforms/tizen-7.0/mobile/widlprocxmls/html5.widlprocxml 
 [81%] => platforms/tizen-7.0/mobile/privileges/privilege-wrt.properties 
 [81%] => platforms/tizen-7.0/mobile/features/feature-wrt.properties 
-[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/Addon/screenshot_circle.png 
 [81%] => platforms/tizen-7.0/mobile/schemas/access.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/xml.xsd 
+[81%] => platforms/tizen-7.0/mobile/schemas/common.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/serviceProfile.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/packaging-configuration.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/widgets.tizen.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/signature_schema.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/widgets.xsd 
+[81%] => platforms/tizen-7.0/wearable/samples/Template/Web/web-widget/preview.png 
 [81%] => platforms/tizen-7.0/mobile/schemas/updates.xsd 
 [81%] => platforms/tizen-7.0/mobile/schemas/local.xsd 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/ic_m_web_companion_s.png 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/ic_m_web_companion_n.png 
-[81%] => platforms/tizen-7.0/mobile/schemas/common.xsd 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/tizen-app-template.xml 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/css/style.css 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/config.xml 
@@ -163,7 +163,7 @@ late-clip-image/data.json
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/icon.png 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js 
 [81%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/devicePubSub.js 
-[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js.map 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/jsencrypt.js 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/client.html 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/js/main.js 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/index.html 
@@ -173,18 +173,18 @@ late-clip-image/data.json
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/ic_s_web_companion.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/tizen-app-template.xml 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/icon.png 
-[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/jsencrypt.js 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/images/tizen_32.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/css/style.css 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/config.xml 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/js/main.js 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/service/service.js 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/index.html 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js.map 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/snapshot.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/ic_s_web_ui_service.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/description.xml 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/ic_m_web_ui_service_n.png 
-[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/project/images/tizen_32.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/tizen-app-template.xml 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebService/ic_l_web_ui_service.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_s.png 
@@ -192,137 +192,136 @@ late-clip-image/data.json
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/images/tizen_32.png 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/css/style.css 
 [82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/config.xml 
-[83%] => platforms/tizen-7.0/wearable/widlprocxmls/tizen.widlprocxml 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/index.html 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/snapshot.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/description.xml 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/ic_s_web_basic.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_n.png 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/js/main.js 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/index.html 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/icon.png 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/snapshot.png 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/description.xml 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/ic_s_web_basic.png 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_n.png 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/tizen-app-template.xml 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/config.xml 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
+[82%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/shared/res/manifest.json 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_s_web_addon.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/tizen-app-template.xml 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/config.xml 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/project/shared/res/manifest.json 
+[83%] => platforms/tizen-7.0/wearable/widlprocxmls/tizen.widlprocxml 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/snapshot.png 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_m_web_addon_s.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/js/main.js 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_l_web_addon.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Basic/project/icon.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_m_web_addon_n.png 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/tizen-app-template.xml 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/description.xml 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/icon.png 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_m_web_addon_n.png 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/Addon/ic_l_web_addon.png 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/tizen-app-template.xml 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/css/style.css 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/config.xml 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/client/README.md 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/icon.png 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/client/css/clientUI.css 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/client/client.html 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/data.json 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image2.jpg 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/title.png 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/images/thumbnail_001.jpg 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/title.png 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/client/images/thumbnail_001.jpg 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/manifest.json 
 [83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/data.json 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/client/images/thumbnail_001.jpg 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
-[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
+[83%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image2.jpg 
 [84%] => platforms/tizen-7.0/mobile/widlprocxmls/tizen.widlprocxml 
-[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
+[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
+[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
+[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_001.jpg 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/manifest.json 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/data.json 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_002.jpg 
-[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_001.jpg 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_005.jpg 
-[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_003.jpg 
+[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_010.jpg 
+[84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_003.jpg 
 [84%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/title.png 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image.png 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_008.jpg 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_001.jpg 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_009.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_002.jpg 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/manifest.json 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/data.json 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_007.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/manifest.json 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/data.json 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_001.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_006.jpg 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_009.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_003.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/title.png 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_005.jpg 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_004.jpg 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_001.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_002.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/manifest.json 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/js/main.js 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/index.html 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/webclip-snapshot.png 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/ic_l_webclip.png 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/js/main.js 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/ic_s_webclip.png 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project.config 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/ic_m_webclip_n.png 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/ic_m_webclip_s.png 
 [85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/description.xml 
 [85%] => platforms/tizen-8.0/tizen/widlprocxmls/w3cwidget.widlprocxml 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/ic_m_webclip_s.png 
 [85%] => platforms/tizen-8.0/tizen/widlprocxmls/html5.widlprocxml 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [85%] => platforms/tizen-8.0/tizen/privileges/privilege-wrt.properties 
 [85%] => platforms/tizen-8.0/tizen/features/feature-wrt.properties 
 [85%] => platforms/tizen-8.0/tizen/schemas/access.xsd 
 [85%] => platforms/tizen-8.0/tizen/schemas/xml.xsd 
 [85%] => platforms/tizen-8.0/tizen/schemas/common.xsd 
-[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_001.jpg 
 [85%] => platforms/tizen-8.0/tizen/schemas/serviceProfile.xsd 
-[85%] => platforms/tizen-8.0/tizen/schemas/signature_schema.xsd 
+[85%] => platforms/tizen-8.0/tizen/schemas/packaging-configuration.xsd 
+[85%] => platforms/tizen-8.0/tizen/schemas/widgets.tizen.xsd 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
 [85%] => platforms/tizen-8.0/tizen/schemas/widgets.xsd 
 [85%] => platforms/tizen-8.0/tizen/schemas/updates.xsd 
 [85%] => platforms/tizen-8.0/tizen/schemas/local.xsd 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/ic_m_web_companion_s.png 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/ic_m_web_companion_n.png 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/tizen-app-template.xml 
-[85%] => platforms/tizen-8.0/tizen/schemas/widgets.tizen.xsd 
+[85%] => platforms/tizen-8.0/tizen/schemas/signature_schema.xsd 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/css/style.css 
-[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/config.xml 
+[85%] => platforms/tizen-7.0/mobile/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/css/clientUI.css 
-[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/client.js 
+[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/config.xml 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/icon.png 
-[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js 
+[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/client.js 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/devicePubSub.js 
-[85%] => platforms/tizen-8.0/tizen/schemas/packaging-configuration.xsd 
+[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/client.html 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/js/main.js 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/index.html 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/snapshot.png 
 [85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/description.xml 
-[85%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/ic_l_web_companion.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/jsencrypt.js 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/ic_s_web_companion.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/tizen-app-template.xml 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/ic_l_web_companion.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/images/tizen_32.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/css/style.css 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/icon.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/config.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/js/main.js 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/service/service.js 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/index.html 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js.map 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/snapshot.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/ic_s_web_ui_service.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/description.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/ic_m_web_ui_service_n.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/ic_l_web_ui_service.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/tizen-app-template.xml 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/service/service.js 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/ic_m_web_basic_s.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/ic_l_web_basic.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/icon.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/snapshot.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/images/tizen_32.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebService/project/icon.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/css/style.css 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/config.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/js/main.js 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/index.html 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/project/icon.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/description.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/snapshot.png 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Basic/ic_s_web_basic.png 
@@ -332,12 +331,13 @@ late-clip-image/data.json
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/project/config.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/project/shared/res/manifest.json 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/description.xml 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_m_web_addon_s.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_m_web_addon_n.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_l_web_addon.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/tizen-app-template.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/snapshot.png 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_m_web_addon_s.png 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/description.xml 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_m_web_addon_n.png 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/tizen-app-template.xml 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Addon/ic_l_web_addon.png 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/Companion/project/shared/res/client/js/libs/socket.io.min.js.map 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/css/style.css 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/config.xml 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/client/README.md 
@@ -347,57 +347,57 @@ late-clip-image/data.json
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/data.json 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/images/thumbnail_001.jpg 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/title.png 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image2.jpg 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/client/images/thumbnail_001.jpg 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/manifest.json 
 [86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/data.json 
-[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/client/images/thumbnail_001.jpg 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image2.jpg 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
+[86%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
 [87%] => platforms/tizen-8.0/tizen/widlprocxmls/tizen.widlprocxml 
-[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/title.png 
-[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_003.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_002.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/manifest.json 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/data.json 
-[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_001.jpg 
-[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_005.jpg 
+[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-list/images/thumbnail_004.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image/images/image.png 
+[87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_005.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_010.jpg 
 [87%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/title.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_003.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_008.jpg 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_002.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_009.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_001.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_006.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/manifest.json 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/data.json 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_006.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_004.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/manifest.json 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_002.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/data.json 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_001.jpg 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_003.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-favorite/images/thumbnail_007.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_003.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/title.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_005.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_004.jpg 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_001.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_006.jpg 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/manifest.json 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/js/main.js 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/index.html 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/webclip-snapshot.png 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_l_webclip.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_002.jpg 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_l_webclip.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project.config 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_m_webclip_n.png 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_s_webclip.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_m_webclip_s.png 
 [88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/description.xml 
 [88%] => platforms/tizen-6.0/wearable/widlprocxmls/w3cwidget.widlprocxml 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/ic_s_webclip.png 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
 [88%] => platforms/tizen-6.0/wearable/codeassist/webwidget/cssCodeAssist.xml 
 [88%] => platforms/tizen-6.0/wearable/codeassist/webwidget/ecmascript.js 
-[88%] => platforms/tizen-6.0/wearable/codeassist/webwidget/tizen.js 
 [88%] => platforms/tizen-6.0/wearable/widlprocxmls/html5.widlprocxml 
+[88%] => platforms/tizen-6.0/wearable/codeassist/webwidget/tizen.js 
 [88%] => platforms/tizen-6.0/wearable/codeassist/webwidget/htmlCodeAssist.xml 
 [88%] => platforms/tizen-6.0/wearable/privileges/privilege-wrt.properties 
 [88%] => platforms/tizen-6.0/wearable/features/feature-wrt.properties 
@@ -407,29 +407,29 @@ late-clip-image/data.json
 [88%] => platforms/tizen-6.0/wearable/schemas/serviceProfile.xsd 
 [88%] => platforms/tizen-6.0/wearable/schemas/packaging-configuration.xsd 
 [88%] => platforms/tizen-6.0/wearable/schemas/widgets.tizen.xsd 
-[88%] => platforms/tizen-6.0/wearable/schemas/signature_schema.xsd 
+[88%] => platforms/tizen-6.0/wearable/schemas/widgets.xsd 
 [88%] => platforms/tizen-6.0/wearable/schemas/updates.xsd 
 [88%] => platforms/tizen-6.0/wearable/schemas/local.xsd 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/tizen-app-template.xml 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/ic_m_web_basic_s.png 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/ic_l_web_basic.png 
-[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/icon.png 
+[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-container/images/thumbnail_007.jpg 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/css/style.css 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/config.xml 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/js/main.js 
-[88%] => platforms/tizen-6.0/wearable/schemas/widgets.xsd 
+[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/icon.png 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/project/index.html 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/description.xml 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/ic_s_web_basic.png 
-[88%] => platforms/tizen-8.0/tizen/samples/Template/Web/WebClip/project/shared/res/webclip/template-clip-image-notitle/images/image.jpg 
-[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/screenshot.png 
+[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/ic_m_web_basic_n.png 
+[88%] => platforms/tizen-6.0/wearable/schemas/signature_schema.xsd 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/LICENSE 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_n.png 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/tizen-app-template.xml 
-[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/ic_m_web_basic_n.png 
 [88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/ic_m_web_input_method_editor_s.png 
+[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/icon.png 
+[88%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/lib/web-helper-client.js 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/basic/screenshot_circle.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_shift.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_space.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/images/tizen_32.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_back.png 
@@ -439,116 +439,116 @@ late-clip-image/data.json
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/config.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/js/user-script.js 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/index.html 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/lib/web-helper-client.js 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/images/icon_shift.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/screenshot.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/ic_s_web_input_method_editor.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/screenshot_circle.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/project/icon.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/ic_l_web_input_method_editor.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/description.xml 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/ic_l_web_input_method_editor.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/tizen-app-template.xml 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/IMEApplication/screenshot_circle.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/images/tizen_32.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/css/style.css 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/config.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/js/main.js 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/service/service.js 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/index.html 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/icon.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_s_web_ui_service.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/project/icon.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/description.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_m_web_ui_service_n.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/snapshot_circle.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_l_web_ui_service.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_s_web_addon.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/tizen-app-template.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/project/config.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_l_web_ui_service.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/project/shared/res/manifest.json 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/snapshot_circle.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/description.xml 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_m_web_addon_s.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_l_web_addon.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_m_web_addon_n.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/tizen-app-template.xml 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/icon.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_m_web_addon_s.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/css/style.css 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/ic_l_web_addon.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/icon.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/js/main.js 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/index.html 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/config.xml 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/index.html 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/preview.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/ic_l_widget.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/ic_m_widget_n.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/ic_s_widget.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/description.xml 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/ic_m_widget_n.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/screenshot_circle.png 
 [89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/ic_m_widget_s.png 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/preview.png 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/project/widget/Widget/preview.png 
 [89%] => platforms/tizen-6.0/mobile/widlprocxmls/w3cwidget.widlprocxml 
 [89%] => platforms/tizen-6.0/mobile/widlprocxmls/html5.widlprocxml 
 [89%] => platforms/tizen-6.0/mobile/privileges/privilege-wrt.properties 
 [89%] => platforms/tizen-6.0/mobile/features/feature-wrt.properties 
-[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/Addon/screenshot_circle.png 
 [89%] => platforms/tizen-6.0/mobile/schemas/access.xsd 
+[89%] => platforms/tizen-6.0/wearable/samples/Template/Web/web-widget/preview.png 
 [89%] => platforms/tizen-6.0/mobile/schemas/xml.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/common.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/serviceProfile.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/packaging-configuration.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/widgets.tizen.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/signature_schema.xsd 
-[89%] => platforms/tizen-6.0/mobile/schemas/updates.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/widgets.xsd 
+[89%] => platforms/tizen-6.0/mobile/schemas/updates.xsd 
 [89%] => platforms/tizen-6.0/mobile/schemas/local.xsd 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/tizen-app-template.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/images/tizen_32.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/css/style.css 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/config.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/js/main.js 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/icon.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/service/service.js 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/snapshot.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/icon.png 
+[89%] => platforms/tizen-6.0/wearable/widlprocxmls/tizen.widlprocxml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/project/index.html 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/ic_s_web_ui_service.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/snapshot.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/ic_m_web_ui_service_s.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/description.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/ic_m_web_ui_service_n.png 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/ic_s_web_ui_service.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/tizen-app-template.xml 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_s.png 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_l_web_basic.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/WebService/ic_l_web_ui_service.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_l_web_basic.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/images/tizen_32.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/css/style.css 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/config.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/js/main.js 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/index.html 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/snapshot.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/icon.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/project/index.html 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/description.xml 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/snapshot.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_s_web_basic.png 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_n.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/ic_s_web_addon.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/tizen-app-template.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/project/config.xml 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/project/shared/res/tmplDefault.js 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/project/shared/res/manifest.json 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/snapshot.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_n.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/ic_m_web_addon_s.png 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/description.xml 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/project/shared/res/manifest.json 
-[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/ic_l_web_addon.png 
-[89%] => library/sdk-utils.sh 
 [89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/ic_m_web_addon_n.png 
+[89%] => library/sdk-utils.sh 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Basic/ic_m_web_basic_s.png 
+[89%] => platforms/tizen-6.0/mobile/samples/Template/Web/Addon/ic_l_web_addon.png 
 [89%] => library/sdk-utils.jar 
-[89%] => platforms/tizen-6.0/wearable/widlprocxmls/tizen.widlprocxml 
+[89%] => library/sdk-utils-core.jar 
+[89%] => package-manager/package-manager.bin 
+[89%] => package-manager/tizen-studio-package-manager.png 
+[89%] => package-manager/package-manager-cli.bin 
+[89%] => package-manager/tizen-studio-menu.png 
 [90%] => platforms/tizen-6.0/mobile/widlprocxmls/tizen.widlprocxml 
-[90%] => package-manager/package-manager.bin 
-[90%] => package-manager/tizen-studio-package-manager.png 
-[90%] => package-manager/package-manager-cli.bin 
-[90%] => package-manager/tizen-studio-menu.png 
-[90%] => library/sdk-utils-core.jar 
 [90%] => package-manager/tizen-studio-uninstaller.png 
 [90%] => package-manager/package-manager-uninstaller.bin 
 [91%] => license/TizenSDK_OpenSource_License_Information.pdf 
 [92%] => package-manager/PackageManagerV2-cli.jar 
-[94%] => package-manager/PackageManagerV2.jar 
-[96%] => package-manager/PackageManagerV2-uninstaller.jar 
+[94%] => package-manager/PackageManagerV2-uninstaller.jar 
+[96%] => package-manager/PackageManagerV2.jar 
 [99%] => license/TizenPlatform_3.0_OpenSource_License_Information.pdf 
 [100%] =>  
 Installation has been completed!
@@ -576,7 +576,7 @@ Usage:  tizen certificate [args]
                                       (Required).
  -s (--state) <state>                Specify the user's state.
  -u (--unit) <unit>                  Specify the user's organization unit.
-Phiên bản app: 1.0.0
+Phiên bản app: 1.1.0
 == 2. Tạo chứng chỉ, ký và đóng gói ==
 No path option. Will be generated on '/home/runner/tizen-studio-data/keystore/author'.
 Created the working directory.
@@ -615,7 +615,7 @@ Distributor1 certificate : /home/runner/tizen-studio/tools/certificate-generator
 Excludes File Pattern: {.manifest.tmp, .delta.lst}
 Ignore File: /home/runner/work/_temp/mwtv/build/1/.manifest.tmp
 Package File Location: /home/runner/work/_temp/mwtv/build/1/MaiWokTV.wgt
-TV 1: MaiWokTV.wgt 156816 bytes
+TV 1: MaiWokTV.wgt 159923 bytes
   CERT subject=C = DE, CN = Mai Wok TV | notAfter=Jan  1 00:00:00 2027 GMT
   CERT subject=O = Tizen Association, OU = Tizen Association, CN = Tizen Developers CA | notAfter=Jan  1 00:00:00 2027 GMT
   CERT subject=C = KR, ST = Suwon, L = Suwon, O = Tizen Test CA, OU = Tizen Distributor Test CA, CN = Tizen Public Distributor Signer | notAfter=Oct 27 13:03:04 2022 GMT
@@ -623,71 +623,71 @@ TV 1: MaiWokTV.wgt 156816 bytes
 Archive:  /home/runner/work/maiwokzo/maiwokzo/tv/app/1/MaiWokTV.wgt
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     5005  2026-12-22 16:19   author-signature.xml
-     1127  2026-12-22 16:19   config.xml
-   149570  2026-12-22 16:19   icon.png
-      457  2026-12-22 16:19   index.html
-     2401  2026-12-22 16:19   main.js
-     5083  2026-12-22 16:19   signature1.xml
-      646  2026-12-22 16:19   style.css
-       93  2026-12-22 16:19   tv.js
+     5007  2026-12-22 17:15   author-signature.xml
+     1127  2026-12-22 17:15   config.xml
+   149570  2026-12-22 17:15   icon.png
+      420  2026-12-22 17:15   index.html
+    11805  2026-12-22 17:15   player.js
+     5085  2026-12-22 17:15   signature1.xml
+     1001  2026-12-22 17:15   style.css
+       93  2026-12-22 17:15   tv.js
 ---------                     -------
-   164382                     8 files
+   174108                     8 files
 Author certficate: /home/runner/tizen-studio-data/keystore/author/mwtv.p12
 Distributor1 certificate : /home/runner/tizen-studio/tools/certificate-generator/certificates/distributor/tizen-distributor-signer.p12
 Excludes File Pattern: {.manifest.tmp, .delta.lst}
 Ignore File: /home/runner/work/_temp/mwtv/build/2/.manifest.tmp
 Package File Location: /home/runner/work/_temp/mwtv/build/2/MaiWokTV.wgt
-TV 2: MaiWokTV.wgt 156818 bytes
+TV 2: MaiWokTV.wgt 159922 bytes
 Archive:  /home/runner/work/maiwokzo/maiwokzo/tv/app/2/MaiWokTV.wgt
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     5005  2026-12-22 16:19   author-signature.xml
-     1127  2026-12-22 16:19   config.xml
-   149570  2026-12-22 16:19   icon.png
-      457  2026-12-22 16:19   index.html
-     2401  2026-12-22 16:19   main.js
-     5083  2026-12-22 16:19   signature1.xml
-      646  2026-12-22 16:19   style.css
-       93  2026-12-22 16:19   tv.js
+     5007  2026-12-22 17:15   author-signature.xml
+     1127  2026-12-22 17:15   config.xml
+   149570  2026-12-22 17:15   icon.png
+      420  2026-12-22 17:15   index.html
+    11805  2026-12-22 17:15   player.js
+     5085  2026-12-22 17:15   signature1.xml
+     1001  2026-12-22 17:15   style.css
+       93  2026-12-22 17:15   tv.js
 ---------                     -------
-   164382                     8 files
+   174108                     8 files
 Author certficate: /home/runner/tizen-studio-data/keystore/author/mwtv.p12
 Distributor1 certificate : /home/runner/tizen-studio/tools/certificate-generator/certificates/distributor/tizen-distributor-signer.p12
 Excludes File Pattern: {.manifest.tmp, .delta.lst}
 Ignore File: /home/runner/work/_temp/mwtv/build/3/.manifest.tmp
 Package File Location: /home/runner/work/_temp/mwtv/build/3/MaiWokTV.wgt
-TV 3: MaiWokTV.wgt 156818 bytes
+TV 3: MaiWokTV.wgt 159921 bytes
 Archive:  /home/runner/work/maiwokzo/maiwokzo/tv/app/3/MaiWokTV.wgt
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     5005  2026-12-22 16:19   author-signature.xml
-     1127  2026-12-22 16:19   config.xml
-   149570  2026-12-22 16:19   icon.png
-      457  2026-12-22 16:19   index.html
-     2401  2026-12-22 16:19   main.js
-     5083  2026-12-22 16:19   signature1.xml
-      646  2026-12-22 16:19   style.css
-       93  2026-12-22 16:19   tv.js
+     5007  2026-12-22 17:15   author-signature.xml
+     1127  2026-12-22 17:15   config.xml
+   149570  2026-12-22 17:15   icon.png
+      420  2026-12-22 17:15   index.html
+    11805  2026-12-22 17:15   player.js
+     5085  2026-12-22 17:15   signature1.xml
+     1001  2026-12-22 17:15   style.css
+       93  2026-12-22 17:15   tv.js
 ---------                     -------
-   164382                     8 files
+   174108                     8 files
 Author certficate: /home/runner/tizen-studio-data/keystore/author/mwtv.p12
 Distributor1 certificate : /home/runner/tizen-studio/tools/certificate-generator/certificates/distributor/tizen-distributor-signer.p12
 Excludes File Pattern: {.manifest.tmp, .delta.lst}
 Ignore File: /home/runner/work/_temp/mwtv/build/4/.manifest.tmp
 Package File Location: /home/runner/work/_temp/mwtv/build/4/MaiWokTV.wgt
-TV 4: MaiWokTV.wgt 156817 bytes
+TV 4: MaiWokTV.wgt 159922 bytes
 Archive:  /home/runner/work/maiwokzo/maiwokzo/tv/app/4/MaiWokTV.wgt
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     5005  2026-12-22 16:20   author-signature.xml
-     1127  2026-12-22 16:20   config.xml
-   149570  2026-12-22 16:20   icon.png
-      457  2026-12-22 16:20   index.html
-     2401  2026-12-22 16:20   main.js
-     5083  2026-12-22 16:20   signature1.xml
-      646  2026-12-22 16:20   style.css
-       93  2026-12-22 16:20   tv.js
+     5007  2026-12-22 17:15   author-signature.xml
+     1127  2026-12-22 17:15   config.xml
+   149570  2026-12-22 17:15   icon.png
+      420  2026-12-22 17:15   index.html
+    11805  2026-12-22 17:15   player.js
+     5085  2026-12-22 17:15   signature1.xml
+     1001  2026-12-22 17:15   style.css
+       93  2026-12-22 17:15   tv.js
 ---------                     -------
-   164382                     8 files
+   174108                     8 files
 == Xong ==
