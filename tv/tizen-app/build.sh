@@ -19,7 +19,7 @@ if [ ! -x "$TIZEN" ]; then
   sudo apt-get install -y -qq gnome-keyring dbus-x11 libsecret-1-0 zip unzip >/dev/null
   mkdir -p "$WORK"
   found=""
-  for v in 4.6 5.0 5.1 5.5 5.6 6.0 6.1; do
+  for v in ${TIZEN_VERSIONS:-6.1 6.0 5.6 5.5 5.1 5.0}; do
     url="https://download.tizen.org/sdk/Installer/tizen-studio_${v}/web-cli_Tizen_Studio_${v}_ubuntu-64.bin"
     if wget -q -O "$WORK/cli.bin" "$url"; then found="$v"; echo "Tải được Tizen Studio CLI $v"; break; fi
   done
@@ -28,6 +28,7 @@ if [ ! -x "$TIZEN" ]; then
   "$WORK/cli.bin" --accept-license --no-java-check "$STUDIO"
 fi
 "$TIZEN" version || true
+"$TIZEN" certificate --help 2>&1 | head -40 || true
 
 VERSION="$(sed -n 's/.*<widget[^>]* version="\([0-9.]*\)".*/\1/p' "$SRC/config.xml" | head -1)"
 [ -n "$VERSION" ] || VERSION="$(grep -o 'version="[0-9]*\.[0-9]*\.[0-9]*"' "$SRC/config.xml" | head -1 | cut -d'"' -f2)"
@@ -78,6 +79,15 @@ for n in $TVS; do
 XML
   cp "$OUT/$n/sssp_config.xml" "$OUT/$n/SSSP_CONFIG.xml"
   echo "TV $n: MaiWokTV.wgt $size bytes"
+  if [ "$n" = "1" ]; then   # ghi hạn chứng chỉ vào nhật ký để kiểm tra
+    for f in author-signature.xml signature1.xml; do
+      unzip -p "$wgt" "$f" | python3 -c 'import sys,re,base64,subprocess
+x=sys.stdin.read()
+for c in re.findall(r"<X509Certificate>\s*(.*?)\s*</X509Certificate>", x, re.S):
+    d=base64.b64decode("".join(c.split()))
+    print("  CERT", subprocess.run(["openssl","x509","-inform","DER","-noout","-subject","-enddate"],input=d,capture_output=True).stdout.decode().strip().replace(chr(10)," | "))'
+    done
+  fi
   unzip -l "$OUT/$n/MaiWokTV.wgt"
 done
 INNER
