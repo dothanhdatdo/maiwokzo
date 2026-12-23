@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Đóng gói + ký app Mai Wok TV cho màn hình Samsung (Tizen), mỗi tivi 1 gói:
-#   tv/app/1 … tv/app/4  ← mỗi thư mục có MaiWokTV.wgt + sssp_config.xml
+#   tv/app/1 … tv/app/5  ← mỗi thư mục có MaiWokTV.wgt + sssp_config.xml
 # Trên màn hình: Home → App Management → Install Custom App → https://dothanhdatdo.github.io/maiwokzo/tv/app/1
 # Chạy trong GitHub Actions (.github/workflows/tizen-app.yml). Chứng chỉ ký: loại "Tizen" tạo mới mỗi lần đóng gói.
 set -euo pipefail
@@ -9,7 +9,7 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 SRC="$ROOT/tv/tizen-app/src"
 OUT="$ROOT/tv/app"
 WORK="${RUNNER_TEMP:-/tmp}/mwtv"
-TVS="${TVS:-1 2 3 4}"
+TVS="${TVS:-1 2 3 4 5}"
 STUDIO="$HOME/tizen-studio"
 TIZEN="$STUDIO/tools/ide/bin/tizen"
 

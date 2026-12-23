@@ -44,7 +44,7 @@ window.TV_PLAYLISTS = {
   3: [{ type: "video", src: "media/tv3.mp4", when: TRUA_TV35 }],
   // Tivi 4 = Canva "box to go tv", tự cập nhật từ Canva (xem tv/canva.json).
   4: [{ type: "image", src: "media/tv4.jpg", when: BOX_TV4 }],
-  // Tivi 5: SUSHI-PAUSE – tạm chiếu bảng thông báo thay cho menu Sushi.
-  // Khi bán Sushi lại: đổi src về "media/tv5.png" và đổi TV_VERSION.
-  5: [{ type: "image", src: "media/tv5-sushi-pause.jpg", when: TRUA_TV35 }]
+  // Tivi 5 = Canva "TV 5 – Wok Feuer": video lắc chảo wok có lửa, tự cập nhật từ Canva (xem tv/canva.json).
+  // (Bảng Sushi cũ vẫn còn: media/tv5.png, media/tv5-sushi-pause.jpg)
+  5: [{ type: "video", src: "media/tv5.mp4", when: TRUA_TV35 }]
 };

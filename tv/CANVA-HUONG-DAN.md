@@ -8,6 +8,7 @@ Anh sửa trong Canva, tivi tự đổi theo. Không cần xuất file hay tải
 | TV 2 | "zo- übersicht", trang 2 | https://dothanhdatdo.github.io/maiwokzo/tv/?tv=2 | T2–T7 11:00–21:30 |
 | TV 3 | "zo- übersicht", trang 3 | https://dothanhdatdo.github.io/maiwokzo/tv/?tv=3 | T2–T6 11:00–17:00 |
 | TV 4 | "box to go tv" | https://dothanhdatdo.github.io/maiwokzo/tv/?tv=4 | T2–T6 10:50–16:45 |
+| TV 5 | "TV 5 – Wok Feuer" (video lắc chảo có lửa) | https://dothanhdatdo.github.io/maiwokzo/tv/?tv=5 | T2–T6 11:00–17:00 |
 
 - Trang 1–3 được xuất thành **video MP4** để giữ phần video trong trang (ví dụ dải mì chuyển động).
 - TV 4 được xuất thành **ảnh**. Nội dung đã xoay sẵn trong Canva vì tivi treo dọc.

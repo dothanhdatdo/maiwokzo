@@ -8,6 +8,7 @@ App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là
 | TV 2 | `https://dothanhdatdo.github.io/maiwokzo/tv/app/2` |
 | TV 3 | `https://dothanhdatdo.github.io/maiwokzo/tv/app/3` |
 | TV 4 | `https://dothanhdatdo.github.io/maiwokzo/tv/app/4` |
+| TV 5 | `https://dothanhdatdo.github.io/maiwokzo/tv/app/5` |
 
 ## Cài trên mỗi màn hình (khoảng 3 phút)
 
@@ -36,5 +37,5 @@ App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là
 ## Kỹ thuật (cho người sửa sau này)
 
 - Mã nguồn app: `tv/tizen-app/src/` (`player.js`). App đọc `tv/playlist.js` (cùng file với trang web tivi), tải ảnh/video vào bộ nhớ của màn hình (IndexedDB), rồi chiếu từ bản đã lưu.
-- GitHub Actions `.github/workflows/tizen-app.yml` chạy `tv/tizen-app/build.sh`: cài Tizen Studio CLI, tạo chứng chỉ, ký và đóng gói 4 bản vào `tv/app/<số>/` (`MaiWokTV.wgt` và `sssp_config.xml`). Nhật ký lần đóng gói gần nhất nằm ở `tv/app/build-log.txt`.
+- GitHub Actions `.github/workflows/tizen-app.yml` chạy `tv/tizen-app/build.sh`: cài Tizen Studio CLI, tạo chứng chỉ, ký và đóng gói 5 bản vào `tv/app/<số>/` (`MaiWokTV.wgt` và `sssp_config.xml`). Nhật ký lần đóng gói gần nhất nằm ở `tv/app/build-log.txt`.
 - Sửa app: sửa file trong `src/`, tăng `version` trong `config.xml` (dạng 1.0.1). GitHub tự đóng gói lại. Vì chứng chỉ được tạo mới mỗi lần đóng gói, màn hình đã cài bản cũ có thể không tự lên bản mới được. Khi đó gỡ app ở App Management rồi cài lại địa chỉ cũ.

@@ -34,6 +34,17 @@
           "tivi": "TV 4"
         }
       ]
+    },
+    {
+      "design_id": "DAHeips6PwY",
+      "ten": "TV 5 – Wok Feuer (Mai Wok TV)",
+      "pages": [
+        {
+          "page": 1,
+          "file": "tv/media/tv5.mp4",
+          "tivi": "TV 5"
+        }
+      ]
     }
   ]
 }
