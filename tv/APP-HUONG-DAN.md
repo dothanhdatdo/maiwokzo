@@ -2,6 +2,10 @@
 
 App riêng, cài bằng đúng cách đã cài Yodeck. Màn hình bật lên là chiếu thẳng nội dung của tivi đó, toàn màn hình, và vẫn chiếu được khi mất mạng. Nội dung vẫn tự cập nhật từ Canva như trước.
 
+> ⚠️ **Tình trạng (23.12.2026):** màn hình của quán là **Samsung QMC (Tizen 7)**. Thử cài thì màn hình báo *"Unable to start the app"*. Dòng màn hình này chỉ chạy app ký bằng **chứng chỉ Samsung** gắn với mã DUID của từng màn hình. App hiện đang ký bằng chứng chỉ Tizen miễn phí nên chưa chạy được trên QMC.
+> **Tạm thời:** dùng trình duyệt có sẵn (Settings → Features → Web Browser → Settings → HomePage: Custom = link `…/tv/?tv=<số>`, Refresh Interval: 30 phút).
+> **Muốn dùng app (có lưu sẵn khi mất mạng):** cần tạo chứng chỉ Samsung trong Tizen Studio bằng tài khoản Samsung, kèm DUID của 5 màn hình, rồi cho GitHub ký app bằng chứng chỉ đó.
+
 | Tivi | Địa chỉ cài app (gõ đúng, **không** có dấu / ở cuối) |
 |---|---|
 | TV 1 | `https://dothanhdatdo.github.io/maiwokzo/tv/app/1` |
